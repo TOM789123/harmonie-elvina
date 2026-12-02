@@ -10,7 +10,7 @@ $FRAIS_KM = 'Pour tout déplacement à domicile, les frais kilométriques sont �
 $SEANCES = [
     'guidance' => [
         'titre'    => 'Guidance',
-        'icone'    => 'guidance',
+        'icone'    => 'couronne',
         'accroche' => "Une question ? Besoin d'un éclairage concernant une situation ?",
         'texte'    => [
             "Une séance de guidance où je reçois des informations sous différentes formes qui nous permettent d'explorer ensemble les multiples potentiels qui se présentent à vous.",
