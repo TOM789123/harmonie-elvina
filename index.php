@@ -48,7 +48,7 @@ usort($vedettes, static fn ($a, $b) => strcmp($a['auteur'] === 'Laurianne Mths' 
   <div class="conteneur">
     <div class="titre-section">
       <h2 id="seances-titre">Les séances</h2>
-      <p>À mon cabinet de Saint-Georges-sur-Baulche, à domicile ou à distance.</p>
+      <p>Trois séances au choix, ou un accompagnement sur plusieurs séances. À mon cabinet de Saint-Georges-sur-Baulche, à domicile ou à distance.</p>
     </div>
     <ul class="seances-liste">
 <?php foreach ($SEANCES as $cle => $s): ?>

@@ -592,6 +592,13 @@ b, strong { font-weight: 600; }
 }
 .sommaire a:hover { border-color: var(--sur-sombre-doux); background: rgba(233, 238, 225, .05); }
 .sommaire .icone { width: 1.5rem; height: 1.5rem; color: var(--lumiere); }
+/* Séances au choix : « ou » entre chaque */
+.sommaire--choix { align-items: center; gap: .6rem .75rem; }
+.sommaire--choix li { display: flex; align-items: center; gap: .75rem; }
+.sommaire--choix li + li::before { content: 'ou'; font-style: italic; font-size: var(--t-m); color: var(--sur-sombre-doux); }
+.sommaire-suite { position: relative; z-index: 2; margin: 1.5rem 0 0; font-family: var(--sans); font-size: var(--t-s); color: var(--sur-sombre-doux); }
+.sommaire-suite a { color: var(--lumiere); text-decoration-color: rgba(212, 184, 150, .5); }
+.surtitre { margin: 0 0 .6rem; font-family: var(--sans); font-size: var(--t-s); font-weight: 500; color: var(--ecorce); }
 
 /* Bloc séance détaillé : texte + fiche pratique */
 .bloc-seance { display: grid; gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
