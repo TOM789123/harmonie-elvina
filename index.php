@@ -13,6 +13,7 @@ usort($vedettes, static fn ($a, $b) => strcmp($a['auteur'] === 'Laurianne Mths' 
   <div class="hero__photo">
     <?= photo('chemin', 'Un chemin forestier baigné de soleil, entre les arbres', '(max-width: 56em) 100vw, 47vw', ['loading' => 'eager', 'fetchpriority' => 'high']) ?>
   </div>
+  <div class="hero__logo" aria-hidden="true"><img src="assets/img/logo-harmonie-elvina.png" alt="" width="548" height="548" fetchpriority="high"></div>
   <?= lumiere(90) ?>
   <div class="conteneur hero__contenu">
     <div class="hero__texte">

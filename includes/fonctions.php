@@ -60,6 +60,12 @@ function photo(string $nom, string $alt, string $sizes = '100vw', array $attrs =
 /** Pictogramme du sprite (includes/sprite.php). */
 function icone(string $nom, string $classe = ''): string
 {
+    // Pictogramme fourni sous forme d'image (ex. couronne de la guidance) : assets/img/icone-{nom}.png
+    $fichier = __DIR__ . '/../assets/img/icone-' . $nom . '.png';
+    if (is_file($fichier)) {
+        [$l, $h] = getimagesize($fichier);
+        return '<img class="icone icone--image icone--' . e($nom) . ($classe !== '' ? ' ' . e($classe) : '') . '" src="assets/img/icone-' . e($nom) . '.png" width="' . $l . '" height="' . $h . '" alt="">';
+    }
     return '<svg class="icone icone--' . e($nom) . ($classe !== '' ? ' ' . e($classe) : '') . '" aria-hidden="true" focusable="false"><use href="#i-' . e($nom) . '"></use></svg>';
 }
 
