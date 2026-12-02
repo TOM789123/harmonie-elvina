@@ -48,12 +48,8 @@ $menuActif = $page['menu'] !== '' ? $page['menu'] : $page['cle'];
 
 <header class="entete" data-entete>
   <div class="conteneur entete__barre">
-    <a class="marque" href="index.php"<?= $page['cle'] === 'accueil' ? ' aria-current="page"' : '' ?>>
-      <span class="marque__arbre" aria-hidden="true"></span>
-      <span class="marque__texte">
-        <span class="marque__nom"><?= e(SITE_NOM) ?></span>
-        <span class="marque__metier"><?= e(SITE_METIER) ?></span>
-      </span>
+    <a class="marque marque--logo" href="index.php"<?= $page['cle'] === 'accueil' ? ' aria-current="page"' : '' ?>>
+      <picture><source type="image/webp" srcset="assets/img/logo-entete.webp"><img src="assets/img/logo-entete.png" width="410" height="350" alt="<?= e(SITE_NOM) ?>, <?= e(SITE_METIER) ?> – accueil"></picture>
     </a>
 
     <nav class="nav" aria-label="Menu principal">
