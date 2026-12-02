@@ -1,10 +1,4 @@
-# Harmonie Elvina — configuration Apache
-
-# Site pas encore officiel (refonte en cours de validation) : demander aux moteurs de ne pas l'indexer.
-# À SUPPRIMER à la mise en ligne de la refonte.
-<IfModule mod_headers.c>
-  Header set X-Robots-Tag "noindex, nofollow"
-</IfModule>
+# Harmonie Elvina — site en ligne (https://harmonie-elvina.fr)
 
 # Adresse unique : https://harmonie-elvina.fr (http, www et ancienne adresse provisoire redirigés).
 # Le dossier .well-known reste accessible pour le renouvellement du certificat Let's Encrypt.
@@ -14,4 +8,26 @@
   RewriteCond %{HTTPS} !=on [OR]
   RewriteCond %{HTTP_HOST} !^harmonie-elvina\.fr$ [NC]
   RewriteRule ^ https://harmonie-elvina.fr%{REQUEST_URI} [R=301,L]
+
+  # Anciennes pages de la première version
+  RewriteRule ^guidance-soin-meditation\.php$ /seances.php [R=301,L]
+  RewriteRule ^accompagnement-energetique\.php$ /seances.php [R=301,L]
+</IfModule>
+
+# Cache navigateur des ressources statiques
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType font/woff2 .woff2
+  AddType image/webp .webp
+  AddType image/svg+xml .svg
 </IfModule>

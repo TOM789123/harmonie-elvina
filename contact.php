@@ -1,5 +1,5 @@
 <?php
-/* Contact — Wix : /contact */
+/* Contact : coordonnées + formulaire (jeton, champ piège, délai anti-robots, redirection après envoi) */
 declare(strict_types=1);
 
 session_start();
@@ -28,10 +28,10 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
         $erreurs[] = 'Votre session a expiré : merci de renvoyer le formulaire.';
     }
     if (!filter_var($champs['email'], FILTER_VALIDATE_EMAIL)) {
-        $erreurs[] = 'Merci d’indiquer une adresse e-mail valide.';
+        $erreurs[] = 'Indiquez une adresse e-mail valide, pour que je puisse vous répondre.';
     }
     if ($champs['message'] === '') {
-        $erreurs[] = 'Merci d’écrire votre message.';
+        $erreurs[] = 'Écrivez votre message.';
     }
     foreach ($limites as $cle => $max) {
         $longueur = function_exists('mb_strlen') ? mb_strlen($champs[$cle], 'UTF-8') : strlen($champs[$cle]);
@@ -48,92 +48,87 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
             header('Location: contact.php?envoye=1#formulaire', true, 303);
             exit;
         }
-        $erreurs[] = "Le message n'a pas pu être envoyé. Vous pouvez m'écrire directement à " . CONTACT_DESTINATAIRE . '.';
+        $erreurs[] = "Le message n'a pas pu partir. Vous pouvez m'écrire directement à " . CONTACT_DESTINATAIRE . ' ou m’appeler au ' . TELEPHONE . '.';
     }
 }
 $_SESSION['contact_affiche'] = time();
 
-$page = ['cle' => 'contact', 'titre' => 'Contact'];
+$page = [
+    'cle'         => 'contact',
+    'titre'       => 'Contact',
+    'description' => 'Contacter Harmonie Elvina, médium énergéticienne à Saint-Georges-sur-Baulche : téléphone, e-mail, adresse et formulaire.',
+    'rdv'         => false,
+];
 require __DIR__ . '/includes/entete.php';
 ?>
-<h1 class="titre-page">CONTACT</h1>
+<?= hero_page('Contact', 'Vous pouvez me contacter via mes coordonnées ou encore remplir le formulaire de contact, à vous de choisir.') ?>
 
-<ul class="reseaux reseaux--contact">
-  <li><a href="<?= e(URL_FACEBOOK) ?>" target="_blank" rel="noopener"><img src="<?= e(img('icone-facebook.png')) ?>" width="61" height="61" alt="Facebook"></a></li>
-  <li><a href="<?= e(URL_INSTAGRAM) ?>" target="_blank" rel="noopener"><img src="<?= e(img('icone-instagram.png')) ?>" width="61" height="61" alt="Instagram"></a></li>
-</ul>
+<section class="section">
+  <div class="conteneur contact-grille">
+    <div class="coordonnees">
+      <h2>Coordonnées</h2>
+      <ul>
+        <li><?= icone('telephone') ?><a href="tel:<?= e(TELEPHONE_LIEN) ?>"><?= e(TELEPHONE) ?></a></li>
+        <li><?= icone('email') ?><a href="mailto:<?= e(EMAIL) ?>"><?= e(EMAIL) ?></a></li>
+        <li><?= icone('lieu') ?><address><?= e(ADRESSE_LIEU) ?><br><?= e(ADRESSE_RUE) ?><br><?= e(ADRESSE_VILLE) ?></address></li>
+        <li><?= icone('horloge') ?><span>Uniquement sur rendez-vous<br>les mercredis et samedis matin</span></li>
+      </ul>
+      <ul class="reseaux">
+        <li><a class="reseau reseau--facebook" href="<?= e(URL_FACEBOOK) ?>" target="_blank" rel="noopener"><?= icone('facebook') ?><span class="visuellement-cache">Facebook</span></a></li>
+        <li><a class="reseau reseau--instagram" href="<?= e(URL_INSTAGRAM) ?>" target="_blank" rel="noopener"><?= icone('instagram') ?><span class="visuellement-cache">Instagram</span></a></li>
+      </ul>
+      <p class="coordonnees__fin">Si vous souhaitez avoir davantage d’informations, ou si vous avez une question, n’hésitez pas à me contacter !</p>
+    </div>
 
-<img class="contact__icone" src="<?= e(img('icone-arbre.png')) ?>" width="93" height="91" alt="">
-
-<p class="contact__intro">~ Vous pouvez me contacter via mes coordonnés ou encore remplir le formulaire de contact, à vous de choisir ~</p>
-
-<h2 class="contact__sous-titre">~ Coordonnées ~</h2>
-
-<div class="coordonnees">
-  <div>
-    <p><a href="mailto:harmonie.elvina@gmail.com">harmonie.elvina@gmail.com</a></p>
-    <p class="coordonnees__tel"><a href="tel:+33659412294">06 59 41 22 94</a></p>
-    <p><a class="u" href="https://www.facebook.com/HarmonieElvina" target="_blank" rel="noopener">https://www.facebook.com/HarmonieElvina</a></p>
-  </div>
-  <address>
-    Espace du Moulin<br>
-    4 B Chemin du Moulin<br>
-    89 000 Saint Georges sur Baulche<br>
-    <i>Uniquement sur rendez-vous</i><br>
-    <i>les Mercredis et Samedis matin</i>
-  </address>
-</div>
-
-<img class="contact__separateur" src="<?= e(img('deco/separateur-brin.svg')) ?>" width="101" height="34" alt="">
-
-<h2 class="contact__titre-form" id="formulaire">Formulaire de contact</h2>
-
-<form class="formulaire" method="post" action="contact.php#formulaire">
+    <form class="formulaire" id="formulaire" method="post" action="contact.php#formulaire" novalidate>
+      <h2>Formulaire de contact</h2>
 <?php if ($envoye): ?>
-  <p class="alerte alerte--ok" role="status">Merci, votre message a bien été envoyé.</p>
+      <p class="alerte alerte--ok" role="status">Merci, votre message a bien été envoyé. Je vous réponds dès que possible.</p>
 <?php elseif ($erreurs): ?>
-  <div class="alerte alerte--erreur" role="alert">
-    <p>Le message n'a pas été envoyé :</p>
-    <ul>
+      <div class="alerte alerte--erreur" role="alert">
+        <p>Le message n’a pas été envoyé :</p>
+        <ul>
 <?php foreach ($erreurs as $erreur): ?>
-      <li><?= e($erreur) ?></li>
+          <li><?= e($erreur) ?></li>
 <?php endforeach; ?>
-    </ul>
-  </div>
+        </ul>
+      </div>
 <?php endif; ?>
-  <input type="hidden" name="jeton" value="<?= e($_SESSION['contact_jeton']) ?>">
-  <div class="champ-piege" aria-hidden="true">
-    <label for="site_web">Ne pas remplir ce champ</label>
-    <input type="text" id="site_web" name="site_web" tabindex="-1" autocomplete="off">
-  </div>
+      <input type="hidden" name="jeton" value="<?= e($_SESSION['contact_jeton']) ?>">
+      <div class="champ-piege" aria-hidden="true">
+        <label for="site_web">Ne pas remplir ce champ</label>
+        <input type="text" id="site_web" name="site_web" tabindex="-1" autocomplete="off">
+      </div>
 
-  <div class="champ">
-    <label for="prenom">Prénom</label>
-    <input type="text" id="prenom" name="prenom" autocomplete="given-name" maxlength="100" value="<?= e($champs['prenom']) ?>">
-  </div>
-  <div class="champ">
-    <label for="nom">Nom de famille</label>
-    <input type="text" id="nom" name="nom" autocomplete="family-name" maxlength="100" value="<?= e($champs['nom']) ?>">
-  </div>
-  <div class="champ">
-    <label for="telephone">Téléphone</label>
-    <input type="tel" id="telephone" name="telephone" autocomplete="tel" maxlength="30" value="<?= e($champs['telephone']) ?>">
-  </div>
-  <div class="champ">
-    <label for="email">E-mail</label>
-    <input type="email" id="email" name="email" autocomplete="email" maxlength="200" required value="<?= e($champs['email']) ?>">
-  </div>
-  <div class="champ">
-    <label for="message">Message</label>
-    <textarea id="message" name="message" maxlength="5000" required><?= e($champs['message']) ?></textarea>
-  </div>
+      <div class="formulaire__ligne">
+        <div class="champ">
+          <label for="prenom">Prénom</label>
+          <input type="text" id="prenom" name="prenom" autocomplete="given-name" maxlength="100" value="<?= e($champs['prenom']) ?>">
+        </div>
+        <div class="champ">
+          <label for="nom">Nom de famille</label>
+          <input type="text" id="nom" name="nom" autocomplete="family-name" maxlength="100" value="<?= e($champs['nom']) ?>">
+        </div>
+      </div>
+      <div class="formulaire__ligne">
+        <div class="champ">
+          <label for="email">E-mail <span>(obligatoire)</span></label>
+          <input type="email" id="email" name="email" autocomplete="email" maxlength="200" required value="<?= e($champs['email']) ?>">
+        </div>
+        <div class="champ">
+          <label for="telephone">Téléphone</label>
+          <input type="tel" id="telephone" name="telephone" autocomplete="tel" maxlength="30" value="<?= e($champs['telephone']) ?>">
+        </div>
+      </div>
+      <div class="champ">
+        <label for="message">Message <span>(obligatoire)</span></label>
+        <textarea id="message" name="message" maxlength="5000" required><?= e($champs['message']) ?></textarea>
+      </div>
 
-  <button class="formulaire__envoyer" type="submit">Envoyer</button>
-</form>
-
-<img class="contact__separateur-bas" src="<?= e(img('deco/separateur.svg')) ?>" width="120" height="29" alt="">
-
-<p class="contact__fin">Si vous souhaitez avoir davantage d’informations, ou si vous avez une question, n’hésitez pas à me contacter !</p>
-
-<img class="contact__banniere" src="<?= e(img('foret-contact.jpg')) ?>" width="915" height="150" alt="">
+      <div class="formulaire__bas">
+        <button class="bouton bouton--mousse" type="submit">Envoyer le message</button>
+      </div>
+    </form>
+  </div>
+</section>
 <?php require __DIR__ . '/includes/pied.php'; ?>
