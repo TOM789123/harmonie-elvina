@@ -43,8 +43,7 @@
       <ul>
         <li><a href="seances.php#guidance">Guidance</a></li>
         <li><a href="seances.php#soin">Soin énergétique</a></li>
-        <li><a href="seances.php#meditation">Méditation connectée</a></li>
-        <li><a href="accompagnement-energetique.php">Accompagnement personnalisé</a></li>
+        <li><a href="seances.php#meditation">Méditation guidée</a></li>
         <li><a href="animaux.php">Animaux</a></li>
         <li><a href="nettoyage-energetique-lieux.php">Nettoyage énergétique de lieux</a></li>
       </ul>

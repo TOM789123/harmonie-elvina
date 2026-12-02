@@ -9,7 +9,7 @@ require __DIR__ . '/includes/legal.php';
 <section class="section">
   <div class="conteneur"><div class="prose legale">
     <h2>1. Objet</h2>
-    <p>Les présentes conditions s’appliquent aux prestations proposées par <?= e(SITE_NOM) ?> (<?= a_remplir('nom, prénom, statut et SIRET') ?>) : guidance, soin énergétique, méditation connectée, accompagnement énergétique personnalisé, communication et soins aux animaux, et nettoyage énergétique de lieux réalisé avec Flori’Âme. Prendre rendez-vous implique l’acceptation de ces conditions.</p>
+    <p>Les présentes conditions s’appliquent aux prestations proposées par <?= e(SITE_NOM) ?> (<?= a_remplir('nom, prénom, statut et SIRET') ?>) : guidance, soin énergétique, méditation guidée, communication et soins aux animaux, et nettoyage énergétique de lieux réalisé avec Flori’Âme. Prendre rendez-vous implique l’acceptation de ces conditions.</p>
 
     <h2>2. Nature des prestations</h2>
     <p>Les prestations relèvent du bien-être et du développement personnel. Elles reposent sur les perceptions de la praticienne et ne comportent aucune obligation de résultat. Elles ne constituent ni un acte médical, ni un diagnostic, ni un traitement, et ne se substituent pas à un avis ou à un traitement médical, psychologique ou vétérinaire. Le client reste seul responsable de ses décisions.</p>
@@ -19,7 +19,7 @@ require __DIR__ . '/includes/legal.php';
     <p>Les rendez-vous se prennent par téléphone, par e-mail ou via le formulaire de contact. Les séances au cabinet ont lieu à l’<?= e(ADRESSE_LIEU) ?>, <?= e(ADRESSE_RUE) ?>, <?= e(ADRESSE_VILLE) ?>, uniquement sur rendez-vous. Les séances à distance se déroulent par visio WhatsApp, par téléphone, sur photo ou par enregistrement, selon la prestation.</p>
 
     <h2>4. Tarifs</h2>
-    <p>Les tarifs en vigueur sont ceux indiqués sur le site au jour de la prise de rendez-vous (pages <a href="seances.php">Séances</a>, <a href="accompagnement-energetique.php">Accompagnement</a>, <a href="animaux.php">Animaux</a> et <a href="nettoyage-energetique-lieux.php">Nettoyage énergétique de lieux</a>). <?= a_remplir('« TVA non applicable, art. 293 B du CGI » si franchise en base') ?>.</p>
+    <p>Les tarifs en vigueur sont ceux indiqués sur le site au jour de la prise de rendez-vous (pages <a href="seances.php">Séances</a>, <a href="animaux.php">Animaux</a> et <a href="nettoyage-energetique-lieux.php">Nettoyage énergétique de lieux</a>). <?= a_remplir('« TVA non applicable, art. 293 B du CGI » si franchise en base') ?>.</p>
     <p>Pour tout déplacement à domicile, les frais kilométriques (et, le cas échéant, le temps de trajet) s’ajoutent au montant de la séance. Le nettoyage énergétique de lieux fait l’objet d’un devis préalable.</p>
 
     <h2>5. Paiement</h2>

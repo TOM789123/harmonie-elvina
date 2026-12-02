@@ -2,7 +2,7 @@
 /* Accueil */
 $page = [
     'cle'         => 'accueil',
-    'description' => 'Harmonie Elvina, médium énergéticienne à Saint-Georges-sur-Baulche (Yonne) : guidance, soins énergétiques, méditations connectées, accompagnement personnalisé, au cabinet, à domicile ou à distance.',
+    'description' => 'Harmonie Elvina, médium énergéticienne à Saint-Georges-sur-Baulche (Yonne) : guidance, soins énergétiques, méditations guidées, accompagnement personnalisé, au cabinet, à domicile ou à distance.',
 ];
 require __DIR__ . '/includes/entete.php';
 
@@ -48,7 +48,7 @@ usort($vedettes, static fn ($a, $b) => strcmp($a['auteur'] === 'Laurianne Mths' 
   <div class="conteneur">
     <div class="titre-section">
       <h2 id="seances-titre">Les séances</h2>
-      <p>Trois séances au choix, ou un accompagnement sur plusieurs séances. À mon cabinet de Saint-Georges-sur-Baulche, à domicile ou à distance.</p>
+      <p>Trois séances au choix, à mon cabinet de Saint-Georges-sur-Baulche, à domicile ou à distance.</p>
     </div>
     <ul class="seances-liste">
 <?php foreach ($SEANCES as $cle => $s): ?>

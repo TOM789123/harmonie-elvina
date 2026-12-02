@@ -39,32 +39,25 @@ $SEANCES = [
         'notes'    => [$FRAIS_KM],
     ],
     'meditation' => [
-        'titre'    => 'Méditation connectée',
+        'titre'    => 'Méditation guidée',
         'icone'    => 'meditation',
-        'accroche' => "Un temps de pause, de retour à toi, une méditation connectée que je canalise pour t'offrir ce que tu as besoin de recevoir.",
+        'accroche' => "Un temps de pause, de retour à toi, une méditation guidée que je canalise pour t'offrir ce que tu as besoin de recevoir.",
         'texte'    => [
-            "Un temps de pause, de retour à toi, une méditation connectée que je canalise pour t'offrir ce que tu as besoin de recevoir.",
+            "Un temps de pause, de retour à toi, une méditation guidée que je canalise pour t'offrir ce que tu as besoin de recevoir.",
         ],
         'resume'   => ['Durée' => '20 à 45 minutes', 'Lieu' => 'Cabinet, domicile ou à distance', 'Tarif' => '60 € ou 70 € (enregistrée)'],
         'pratique' => [
             'Déroulement' => [
                 'À mon cabinet, à domicile ou à distance (visio WhatsApp ou enregistrement).',
-                "Pour une méditation connectée enregistrée et transmise via WhatsApp, merci de m'envoyer une photo récente de vous en amont.",
+                "Pour une méditation guidée enregistrée et transmise via WhatsApp, merci de m'envoyer une photo récente de vous en amont.",
             ],
             'Durée'       => ['Variable, entre 20 et 45 minutes.'],
             'Tarif'       => [
-                '60 € pour une méditation connectée en cabinet ou à domicile, réglés en espèces, en chèque ou par virement bancaire.',
-                '70 € pour une méditation connectée enregistrée, réglés par virement bancaire lors de la prise de rendez-vous.',
+                '60 € pour une méditation guidée en cabinet ou à domicile, réglés en espèces, en chèque ou par virement bancaire.',
+                '70 € pour une méditation guidée enregistrée, réglés par virement bancaire lors de la prise de rendez-vous.',
             ],
         ],
         'notes'    => [$FRAIS_KM],
-    ],
-    'accompagnement' => [
-        'titre'    => 'Accompagnement énergétique personnalisé',
-        'icone'    => 'accompagnement',
-        'accroche' => "Ensemble, nous pouvons aller chercher en profondeur ce qui fait barrage, ce qui a besoin d'être dénoué, mis en lumière.",
-        'resume'   => ['Rythme' => 'Plusieurs séances, espacées d’au moins 15 jours', 'Première séance' => '1 h 15', 'Tarif' => '115 €, puis 90 € et 80 €'],
-        'url'      => 'accompagnement-energetique.php',
     ],
 ];
 

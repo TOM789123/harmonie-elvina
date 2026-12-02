@@ -33,7 +33,7 @@ require __DIR__ . '/includes/legal.php';
     <p>Les témoignages sont publiés avec l’accord de leurs auteurs. Les polices de caractères Alegreya et Alegreya Sans sont distribuées sous licence libre SIL Open Font License.</p>
 
     <h2>Nature des prestations</h2>
-    <p>Les séances proposées (guidance, soin énergétique, méditation connectée, accompagnement énergétique, communication et soins aux animaux, nettoyage énergétique de lieux) relèvent du bien-être et du développement personnel. Elles ne constituent ni un acte médical, ni un diagnostic, ni un traitement, et ne se substituent en aucun cas à un avis ou à un traitement médical, psychologique ou vétérinaire. Aucun traitement en cours ne doit être interrompu ou modifié sans l’avis du professionnel de santé qui le suit.</p>
+    <p>Les séances proposées (guidance, soin énergétique, méditation guidée, communication et soins aux animaux, nettoyage énergétique de lieux) relèvent du bien-être et du développement personnel. Elles ne constituent ni un acte médical, ni un diagnostic, ni un traitement, et ne se substituent en aucun cas à un avis ou à un traitement médical, psychologique ou vétérinaire. Aucun traitement en cours ne doit être interrompu ou modifié sans l’avis du professionnel de santé qui le suit.</p>
 
     <h2>Liens externes</h2>
     <p>Le site contient des liens vers d’autres sites (Facebook, Instagram, Flori’Âme). <?= e(SITE_NOM) ?> n’est pas responsable de leur contenu ni de leurs pratiques en matière de données personnelles.</p>

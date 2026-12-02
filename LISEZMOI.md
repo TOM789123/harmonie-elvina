@@ -25,8 +25,7 @@ mise en page entièrement refaite. Le site actuel (branche `main`) n'est pas mod
 
 ```
 index.php                       Accueil
-seances.php                     Guidance, soin énergétique, méditation connectée (+ accompagnement, « je propose aussi »)
-accompagnement-energetique.php  Accompagnement énergétique personnalisé
+seances.php                     Guidance, soin énergétique, méditation guidée (trois séances au choix) + « je propose aussi »
 animaux.php                     Communication & soins aux animaux
 nettoyage-energetique-lieux.php Nettoyage énergétique de lieux (avec Flori'Âme)
 temoignages.php                 17 témoignages
@@ -44,9 +43,11 @@ prévoir une redirection 301 à la mise en ligne.
 
 ## Textes
 
+Demandes du 2 décembre 2026 : « méditation connectée » devient « méditation guidée » partout ; l’accompagnement énergétique personnalisé n’est plus proposé (page et mentions retirées) ; la communication avec les défunts n’est plus proposée.
+
 Textes repris du site actuel. Corrections de fautes de frappe évidentes (à signaler à la cliente) :
 
-- Méditation connectée : « Un temps pour de pause » → « Un temps de pause ».
+- Méditation guidée : « Un temps pour de pause » → « Un temps de pause ».
 - Accompagnement : « je vous accompagne votre ce chemin » → « sur ce chemin » ; « état de lieux énergétique » → « état des lieux énergétique » ;
   « en fonction de se qui » → « de ce qui ».
 - Nettoyage : « disfonctionnements » → « dysfonctionnements » ; « Qui sommes nous ? » → « Qui sommes-nous ? » ; « Qu'est -ce » → « Qu'est-ce ».

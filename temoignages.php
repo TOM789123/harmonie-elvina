@@ -3,7 +3,7 @@
 $page = [
     'cle'         => 'temoignages',
     'titre'       => 'Vos témoignages',
-    'description' => 'Témoignages de personnes accompagnées par Harmonie Elvina : guidances, soins énergétiques, méditations connectées.',
+    'description' => 'Témoignages de personnes accompagnées par Harmonie Elvina : guidances, soins énergétiques, méditations guidées.',
 ];
 require __DIR__ . '/includes/entete.php';
 

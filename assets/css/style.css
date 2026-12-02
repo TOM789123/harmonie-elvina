@@ -524,7 +524,9 @@ b, strong { font-weight: 600; }
 .mention { margin-top: 2.5rem; font-family: var(--sans); font-size: var(--t-s); color: var(--encre-douce); }
 
 @media (min-width: 60em) {
-  .seances-liste { grid-template-columns: 1fr 1fr; }
+  .seances-liste { grid-template-columns: repeat(3, 1fr); gap: 0 clamp(2rem, 4vw, 3.5rem); }
+  .seance { grid-template-columns: 1fr; align-content: start; }
+  .seance > .icone { grid-row: auto; margin: 0 0 1rem; }
 }
 
 /* Je propose aussi (sombre) */
