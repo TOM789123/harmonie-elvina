@@ -63,8 +63,8 @@ La présentation d'Harmonie sur l'accueil reprend sa biographie de la page Netto
 
 ## À valider avec la cliente
 
-- **Coordonnées** : la refonte utilise partout celles de la page Contact (Espace du Moulin, 4 B Chemin du Moulin,
-  harmonie.elvina@gmail.com). Le site actuel affiche aussi « 3 Chemin du Moulin » et harmonie.feval@gmail.com sur l'accueil.
+- **Coordonnées** : la refonte utilise partout celles de la page Contact (Espace du Moulin, 3 Chemin du Moulin,
+  harmonie.elvina@gmail.com), adresse confirmée par Thomas le 6/12.
 - **Photos** : celles du site Wix sont en petite taille (1 400 px au plus). Des originaux ou de nouvelles photos de sa forêt
   rendraient l'accueil plus net sur grand écran (`sources/images.py` régénère toutes les tailles).
 - **Extrait de « Demain les chats »** (page Lectures) : emplacement prévu, texte à reprendre du site actuel.

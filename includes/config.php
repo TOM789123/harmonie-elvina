@@ -13,7 +13,7 @@ const TELEPHONE      = '06 59 41 22 94';
 const TELEPHONE_LIEN = '+33659412294';
 const EMAIL          = 'harmonie.elvina@gmail.com';
 const ADRESSE_LIEU   = 'Espace du Moulin';
-const ADRESSE_RUE    = '4 B Chemin du Moulin';
+const ADRESSE_RUE    = '3 Chemin du Moulin';
 const ADRESSE_VILLE  = '89000 Saint-Georges-sur-Baulche';
 const HORAIRES       = 'Uniquement sur rendez-vous';
 

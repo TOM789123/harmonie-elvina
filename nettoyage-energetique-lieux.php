@@ -18,6 +18,22 @@ $sommaire = '<ul class="sommaire">'
 ?>
 <?= hero_page('Nettoyage énergétique de lieux', 'Pour cette prestation, nous intervenons à deux au sein de votre lieu de vie ou de votre lieu de travail afin de les nettoyer énergétiquement.', $visuel, [], $sommaire) ?>
 
+<section class="section section--suivie" aria-labelledby="definition-titre">
+  <div class="conteneur">
+    <div class="prose">
+      <h2 id="definition-titre">Qu’est-ce qu’un nettoyage énergétique de lieu ?</h2>
+      <p>Le nettoyage énergétique consiste à purifier, harmoniser et rééquilibrer les énergies d’un lieu. Nous nous connectons à l’âme du lieu et aux différentes présences et énergies afin de libérer ce qui doit l’être et restaurer une ambiance plus sereine.</p>
+      <p>Le nettoyage peut inclure :</p>
+      <ul class="liste-feuille">
+        <li>libération des énergies lourdes</li>
+        <li>nettoyage émotionnel et énergétique du lieu</li>
+        <li>harmonisation globale des énergies</li>
+        <li>neutralisation d’influences négatives</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section class="section section--serree">
   <div class="conteneur">
     <div class="prose">
@@ -56,7 +72,7 @@ $sommaire = '<ul class="sommaire">'
 </section>
 
 <section class="section">
-  <div class="conteneur deux-colonnes">
+  <div class="conteneur">
     <div class="prose">
       <h2>Pourquoi travailler en binôme ?</h2>
       <p>Intervenir à deux nous permet :</p>
@@ -67,17 +83,6 @@ $sommaire = '<ul class="sommaire">'
         <li>d’assurer une meilleure sécurité énergétique</li>
       </ul>
       <p class="apres-liste">Nous intervenons principalement à distance, une méthode que nos expériences ont confirmée comme tout aussi efficace qu’en présentiel.</p>
-    </div>
-    <div class="prose">
-      <h2>Qu’est-ce qu’un nettoyage énergétique de lieu ?</h2>
-      <p>Le nettoyage énergétique consiste à purifier, harmoniser et rééquilibrer les énergies d’un lieu. Nous nous connectons à l’âme du lieu et aux différentes présences et énergies afin de libérer ce qui doit l’être et restaurer une ambiance plus sereine.</p>
-      <p>Le nettoyage peut inclure :</p>
-      <ul class="liste-feuille">
-        <li>libération des énergies lourdes</li>
-        <li>nettoyage émotionnel du lieu</li>
-        <li>harmonisation globale des énergies</li>
-        <li>neutralisation d’influences négatives</li>
-      </ul>
     </div>
   </div>
 </section>
