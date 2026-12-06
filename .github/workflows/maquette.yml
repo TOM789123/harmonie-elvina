@@ -8,7 +8,7 @@ on:
     branches: [refonte]
   workflow_dispatch:
 
-concurrency: deploiement-o2switch
+concurrency: maquette-o2switch
 
 jobs:
   ftp:
