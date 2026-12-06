@@ -7,8 +7,7 @@ $page = [
 ];
 require __DIR__ . '/includes/entete.php';
 
-$visuel = '<figure class="dessin">' . photo('dessin-animaux', 'Dessin au crayon : une famille assise de dos, avec ses trois chats', '(max-width: 56em) 90vw, 26rem', ['loading' => 'eager'])
-        . '<figcaption>La famille au complet, septembre 2023</figcaption></figure>';
+$visuel = '<div class="illustration"><img src="assets/img/animaux-clairiere.svg" width="420" height="460" alt="Dessin : un chat et un chien assis côte à côte, de dos, face à la lumière d’une clairière"></div>';
 ?>
 <?= hero_page('Animaux', 'Communication & soins aux animaux', $visuel) ?>
 
