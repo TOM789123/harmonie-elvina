@@ -583,6 +583,7 @@ b, strong { font-weight: 600; }
 .temoignage { margin: 0; }
 .temoignage blockquote { margin: 0; }
 .temoignage blockquote p { font-style: italic; font-size: var(--t-l); line-height: 1.5; }
+.temoignage blockquote p + p { margin-top: .75em; }
 .temoignage--grand blockquote p { font-size: var(--t-xl); line-height: 1.36; letter-spacing: -.005em; }
 .temoignage figcaption { margin-top: 1.25rem; font-family: var(--sans); font-size: var(--t-s); color: var(--encre-douce); }
 .temoignage figcaption b { color: var(--encre); font-weight: 500; }
