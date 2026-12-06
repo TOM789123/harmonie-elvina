@@ -18,8 +18,12 @@ $annees = array_map(static fn ($t) => (int) substr($t['date'], 0, 4), $liste);
     <div class="temoignages-mur">
 <?php foreach ($liste as $t): ?>
       <figure class="temoignage">
-        <blockquote><p><?= e($t['texte']) ?></p></blockquote>
-        <figcaption><b><?= e($t['auteur']) ?></b>, <?= e(mois_annee($t['date'])) ?></figcaption>
+        <blockquote>
+<?php foreach (preg_split('/\n{2,}/', $t['texte']) as $para): ?>
+          <p><?= e(preg_replace('/\s*\n\s*/', ' ', $para)) ?></p>
+<?php endforeach; ?>
+        </blockquote>
+        <figcaption><b><?= e($t['auteur']) ?></b>, <?= e(!empty($t['annee_seule']) ? substr($t['date'], 0, 4) : mois_annee($t['date'])) ?><?= !empty($t['source']) ? ' (avis ' . e($t['source']) . ')' : '' ?></figcaption>
       </figure>
 <?php endforeach; ?>
     </div>
