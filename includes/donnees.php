@@ -72,7 +72,7 @@ $AUTRES = [
     'nettoyage' => [
         'titre' => 'Nettoyage énergétique de lieux',
         'icone' => 'lieux',
-        'texte' => 'Pour cette prestation, nous intervenons à deux afin de nettoyer énergétiquement ton lieu de vie mais aussi ton espace de travail.',
+        'texte' => 'Pour cette prestation, nous intervenons à deux au sein de votre lieu de vie ou de votre lieu de travail afin de les nettoyer énergétiquement.',
         'url'   => 'nettoyage-energetique-lieux.php',
         'lien'  => 'Le nettoyage de lieux',
     ],
