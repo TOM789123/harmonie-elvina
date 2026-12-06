@@ -192,6 +192,10 @@ b, strong { font-weight: 600; }
   backdrop-filter: blur(12px);
   box-shadow: 0 1px 0 var(--trait-sombre);
 }
+/* Menu mobile ouvert : pas de flou d'arrière-plan sur l'en-tête, sinon le panneau (position fixed)
+   se cale sur l'en-tête au lieu de l'écran et n'apparaît qu'en partie. */
+.menu-ouvert .entete { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--sous-bois); }
+.menu-ouvert .cookie-info-btn, .menu-ouvert .cookie-info-panneau { display: none !important; }
 .entete__barre {
   position: relative;
   z-index: 2;
