@@ -16,7 +16,7 @@ $sommaire = '<ul class="sommaire">'
     . '<li><a href="#contact">Nous contacter</a></li>'
     . '</ul>';
 ?>
-<?= hero_page('Nettoyage énergétique de lieux', 'Pour cette prestation, nous intervenons à deux afin de nettoyer énergétiquement ton lieu de vie mais aussi ton espace de travail.', $visuel, [], $sommaire) ?>
+<?= hero_page('Nettoyage énergétique de lieux', 'Pour cette prestation, nous intervenons à deux au sein de votre lieu de vie ou de votre lieu de travail afin de les nettoyer énergétiquement.', $visuel, [], $sommaire) ?>
 
 <section class="section section--serree">
   <div class="conteneur">
@@ -39,8 +39,8 @@ $sommaire = '<ul class="sommaire">'
     <div class="deux-colonnes">
       <article class="profil">
         <h3>Harmonie</h3>
-        <p class="profil__role">Médium énergéticienne</p>
-        <p>Médium énergéticienne, mes capacités me permettent de voir, de ressentir, d’entendre et de communiquer avec les mondes subtils : âmes, guides, défunts, animaux, énergies des lieux et objets.</p>
+        <p class="profil__role">Médium</p>
+        <p>Médium, mes capacités me permettent de voir, de ressentir, d’entendre et de communiquer avec les mondes subtils : âmes, guides, défunts, animaux, énergies des lieux et objets.</p>
         <p>Suite à ma rencontre avec Fabienne Casabianca et Sorine Andrée en 2021, j’ai choisi d’approfondir ce chemin qui m’appelait depuis l’enfance.</p>
         <p>En 2025, j’ai rencontré Flori’Âme et de cette rencontre est née l’envie de proposer ensemble des nettoyages énergétiques de lieux.</p>
       </article>
