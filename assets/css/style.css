@@ -609,6 +609,7 @@ b, strong { font-weight: 600; }
 .prose--avant-bloc { margin-bottom: clamp(2.5rem, 5vw, 3.5rem); }
 .deux-colonnes .prose h2 { font-size: var(--t-xl); }
 .section--serree { padding-block: clamp(3rem, 6vw, 5rem); }
+.section--suivie { padding-bottom: 0; }
 .apres-liste { margin-top: 1.5rem; }
 
 /* Sommaire de page */
