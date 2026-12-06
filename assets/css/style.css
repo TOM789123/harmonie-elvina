@@ -798,9 +798,8 @@ b, strong { font-weight: 600; }
 .medaillon img { width: 100%; height: auto; }
 
 /* Dessin (page animaux) */
-.dessin { margin: 0; width: 100%; max-width: 26rem; }
-.dessin img { border-radius: .375rem; box-shadow: 0 1.5rem 3rem -1.5rem rgba(0, 0, 0, .55); transform: rotate(-1.5deg); }
-.dessin figcaption { margin-top: 1.1rem; font-style: italic; font-size: var(--t-s); color: var(--sur-sombre-doux); text-align: right; }
+.illustration { width: 100%; max-width: 24rem; }
+.illustration img { width: 100%; height: auto; filter: drop-shadow(0 1.5rem 2.5rem rgba(0, 0, 0, .35)); }
 
 /* Témoignages (page) */
 .temoignages-mur { columns: 1; column-gap: 1.5rem; }

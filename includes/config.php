@@ -15,7 +15,7 @@ const EMAIL          = 'harmonie.elvina@gmail.com';
 const ADRESSE_LIEU   = 'Espace du Moulin';
 const ADRESSE_RUE    = '4 B Chemin du Moulin';
 const ADRESSE_VILLE  = '89000 Saint-Georges-sur-Baulche';
-const HORAIRES       = 'Uniquement sur rendez-vous, les mercredis et samedis matin';
+const HORAIRES       = 'Uniquement sur rendez-vous';
 
 const URL_FACEBOOK  = 'https://www.facebook.com/HarmonieElvina/';
 const URL_INSTAGRAM = 'https://www.instagram.com/harmonie_elvina/';

@@ -71,7 +71,7 @@ require __DIR__ . '/includes/entete.php';
         <li><?= icone('telephone') ?><a href="tel:<?= e(TELEPHONE_LIEN) ?>"><?= e(TELEPHONE) ?></a></li>
         <li><?= icone('email') ?><a href="mailto:<?= e(EMAIL) ?>"><?= e(EMAIL) ?></a></li>
         <li><?= icone('lieu') ?><address><?= e(ADRESSE_LIEU) ?><br><?= e(ADRESSE_RUE) ?><br><?= e(ADRESSE_VILLE) ?></address></li>
-        <li><?= icone('horloge') ?><span>Uniquement sur rendez-vous<br>les mercredis et samedis matin</span></li>
+        <li><?= icone('horloge') ?><span>Uniquement sur rendez-vous</span></li>
       </ul>
       <ul class="reseaux">
         <li><a class="reseau reseau--facebook" href="<?= e(URL_FACEBOOK) ?>" target="_blank" rel="noopener"><?= icone('facebook') ?><span class="visuellement-cache">Facebook</span></a></li>
