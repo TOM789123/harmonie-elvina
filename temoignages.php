@@ -11,7 +11,7 @@ $liste = $TEMOIGNAGES;
 usort($liste, static fn ($a, $b) => strcmp($b['date'], $a['date']));
 $annees = array_map(static fn ($t) => (int) substr($t['date'], 0, 4), $liste);
 ?>
-<?= hero_page('Vos témoignages', count($liste) . ' témoignages partagés entre ' . min($annees) . ' et ' . max($annees) . '.') ?>
+<?= hero_page('Vos témoignages', count($liste) . ' témoignages partagés entre ' . min($annees) . ' et ' . max($annees) . '.', '<div class="illustration"><img src="assets/img/illu-temoignages.svg" width="420" height="460" alt="Dessin : un petit oiseau qui chante sur une branche, face au soleil couchant"></div>') ?>
 
 <section class="section">
   <div class="conteneur">

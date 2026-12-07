@@ -41,7 +41,7 @@ function titres(array $titres): string
     return $cites ? implode(', ', $cites) . ' et ' . $dernier : $dernier;
 }
 ?>
-<?= hero_page('Références bibliographiques', 'Parce qu’il me tient à cœur de vous partager les lectures qui accompagnent mon cheminement.') ?>
+<?= hero_page('Références bibliographiques', 'Parce qu’il me tient à cœur de vous partager les lectures qui accompagnent mon cheminement.', '<div class="illustration"><img src="assets/img/illu-references.svg" width="420" height="460" alt="Dessin : un livre ouvert posé sur une souche, d’où des feuilles s’envolent vers la lumière"></div>') ?>
 
 <section class="section">
   <div class="conteneur">

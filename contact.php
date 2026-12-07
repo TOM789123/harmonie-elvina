@@ -61,7 +61,7 @@ $page = [
 ];
 require __DIR__ . '/includes/entete.php';
 ?>
-<?= hero_page('Contact', 'Vous pouvez me contacter via mes coordonnées ou encore remplir le formulaire de contact, à vous de choisir.') ?>
+<?= hero_page('Contact', 'Vous pouvez me contacter via mes coordonnées ou encore remplir le formulaire de contact, à vous de choisir.', '<div class="illustration"><img src="assets/img/illu-contact.svg" width="420" height="460" alt="Dessin : un sentier de forêt, éclairé par une lanterne, qui mène vers la lumière"></div>') ?>
 
 <section class="section">
   <div class="conteneur contact-grille">
