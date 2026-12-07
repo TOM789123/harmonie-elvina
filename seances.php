@@ -16,7 +16,7 @@ foreach ($detail as $cle) {
 }
 $sommaire .= '</ul>';
 ?>
-<?= hero_page('Les séances', 'Trois séances au choix, selon ton besoin du moment : une guidance, un soin énergétique ou une méditation guidée. Chacune est une séance à part entière.', '', [], $sommaire) ?>
+<?= hero_page('Les séances', 'Trois séances au choix, selon ton besoin du moment : une guidance, un soin énergétique ou une méditation guidée. Chacune est une séance à part entière.', '<div class="illustration"><img src="assets/img/illu-seances.svg" width="420" height="460" alt="Dessin : une personne assise en tailleur, de dos, en méditation face au soleil"></div>', [], $sommaire) ?>
 
 <section class="section">
   <div class="conteneur">
