@@ -845,6 +845,7 @@ b, strong { font-weight: 600; }
 .coordonnees .reseaux { display: flex; margin-top: 1.5rem; }
 
 .coordonnees__fin { margin: 1.75rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--trait); font-family: var(--serif); font-style: italic; font-size: var(--t-m); color: var(--encre-douce); }
+.coordonnees__neutre { margin: .9rem 0 0; font-family: var(--serif); font-style: italic; font-size: var(--t-m); color: var(--encre-douce); }
 
 /* Formulaire */
 .formulaire h2 { font-size: var(--t-2xl); margin-bottom: 1.75rem; }
