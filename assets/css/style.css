@@ -495,7 +495,7 @@ b, strong { font-weight: 600; }
 .hero-page__intro { max-width: 36rem; margin: 1.5rem 0 0; font-size: var(--t-l); line-height: 1.5; color: var(--sur-sombre-doux); }
 .hero-page__parent { margin-bottom: 1.25rem; font-family: var(--sans); font-size: var(--t-s); }
 .hero-page__parent a { color: var(--fougere); text-decoration-color: rgba(157, 180, 127, .4); }
-.hero-page__visuel { justify-self: start; width: 100%; max-width: 22rem; }
+.hero-page__visuel { justify-self: center; width: 100%; max-width: 22rem; }
 .hero-page__photo { aspect-ratio: 4 / 5; border-radius: 11rem .5rem 11rem .5rem; overflow: hidden; }
 .hero-page__photo picture, .hero-page__photo img { width: 100%; height: 100%; object-fit: cover; }
 @media (min-width: 56em) {
@@ -803,11 +803,13 @@ b, strong { font-weight: 600; }
 }
 
 /* Logo dans un médaillon clair (en-têtes sombres) */
-.medaillon { display: grid; place-items: center; width: 100%; max-width: 18rem; padding: 2.25rem 3rem 2.75rem; border-radius: 6rem .5rem; background: var(--brume); }
-.medaillon img { width: 100%; height: auto; }
+/* Même format que les illustrations (420 × 460, coins « feuille ») */
+.medaillon { display: grid; place-items: center; width: 100%; aspect-ratio: 420 / 460; padding: 2.75rem 2.5rem; border-radius: 6.3rem .5rem; background: var(--brume); box-shadow: 0 1.5rem 2.5rem -1rem rgba(0, 0, 0, .35); }
+.medaillon picture { display: block; width: 100%; }
+.medaillon img { display: block; width: 100%; height: auto; }
 
 /* Dessin (page animaux) */
-.illustration { width: 100%; max-width: 24rem; }
+.illustration { width: 100%; max-width: 24rem; margin-inline: auto; }
 .illustration img { width: 100%; height: auto; filter: drop-shadow(0 1.5rem 2.5rem rgba(0, 0, 0, .35)); }
 
 /* Témoignages (page) */

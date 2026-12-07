@@ -8,7 +8,7 @@ $page = [
 ];
 require __DIR__ . '/includes/entete.php';
 
-$visuel = '<div class="medaillon">' . photo('logo-nettoyage', 'Logo Nettoyage énergétique de lieux', '17rem', ['loading' => 'eager']) . '</div>';
+$visuel = '<div class="medaillon">' . photo('logo-nettoyage', 'Logo Nettoyage énergétique de lieux', '22rem', ['loading' => 'eager']) . '</div>';
 $sommaire = '<ul class="sommaire">'
     . '<li><a href="#qui">Qui sommes-nous ?</a></li>'
     . '<li><a href="#methode">Notre méthode</a></li>'
