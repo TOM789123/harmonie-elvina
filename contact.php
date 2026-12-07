@@ -78,6 +78,7 @@ require __DIR__ . '/includes/entete.php';
         <li><a class="reseau reseau--instagram" href="<?= e(URL_INSTAGRAM) ?>" target="_blank" rel="noopener"><?= icone('instagram') ?><span class="visuellement-cache">Instagram</span></a></li>
       </ul>
       <p class="coordonnees__fin">Si vous souhaitez avoir davantage d’informations, ou si vous avez une question, n’hésitez pas à me contacter !</p>
+      <p class="coordonnees__neutre">Pour rester le plus neutre possible le jour de la séance, merci de ne pas me fournir plus d’informations, sauf en cas de nécessité ou à ma demande.</p>
     </div>
 
     <form class="formulaire" id="formulaire" method="post" action="contact.php#formulaire" novalidate>
