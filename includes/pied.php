@@ -7,7 +7,7 @@
   <div class="conteneur rdv__grille">
     <div class="rdv__texte">
       <h2 id="rdv-titre">Prendre rendez-vous</h2>
-      <p><?= e(HORAIRES) ?>, à l’<?= e(ADRESSE_LIEU) ?> de Saint-Georges-sur-Baulche. Les séances à distance se font par visio WhatsApp, sur photo ou par enregistrement.</p>
+      <p><?= e(HORAIRES) ?>, à l’<?= e(ADRESSE_LIEU) ?> de Saint-Georges-sur-Baulche, à votre domicile ou à distance. Les séances à distance se font par visio WhatsApp, sur photo ou par enregistrement.</p>
     </div>
     <ul class="rdv__coordonnees">
       <li><?= icone('telephone') ?><a href="tel:<?= e(TELEPHONE_LIEN) ?>"><?= e(TELEPHONE) ?></a></li>
