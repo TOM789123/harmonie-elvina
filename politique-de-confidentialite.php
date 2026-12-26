@@ -9,7 +9,7 @@ require __DIR__ . '/includes/legal.php';
 <section class="section">
   <div class="conteneur"><div class="prose legale">
     <h2>Responsable du traitement</h2>
-    <p><?= e(SITE_NOM) ?> (<?= a_remplir('nom et prénom') ?>), <?= e(ADRESSE_LIEU) ?>, <?= e(ADRESSE_RUE) ?>, <?= e(ADRESSE_VILLE) ?> — <a href="mailto:<?= e(EMAIL) ?>"><?= e(EMAIL) ?></a>.</p>
+    <p><?= e(SITE_NOM) ?> (<?= e(LEGAL_NOM) ?>), <?= e(ADRESSE_LIEU) ?>, <?= e(ADRESSE_RUE) ?>, <?= e(ADRESSE_VILLE) ?> — <a href="mailto:<?= e(EMAIL) ?>"><?= e(EMAIL) ?></a>.</p>
 
     <h2>Les données collectées</h2>
     <h3>Formulaire de contact</h3>
