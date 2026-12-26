@@ -12,15 +12,15 @@ require __DIR__ . '/includes/legal.php';
     <p>Le site <?= e($_SERVER['HTTP_HOST'] ?? 'harmonie-elvina.fr') ?> est édité par :</p>
     <ul class="liste-feuille">
       <li><?= e(SITE_NOM) ?> (nom commercial), <?= e(SITE_METIER) ?></li>
-      <li>Nom et prénom de l’entrepreneur : <?= a_remplir('nom et prénom') ?></li>
-      <li>Statut : <?= a_remplir('ex. entrepreneur individuel (micro-entreprise)') ?></li>
-      <li>SIRET : <?= a_remplir('numéro SIRET') ?></li>
-      <li>TVA : <?= a_remplir('« TVA non applicable, art. 293 B du CGI » si franchise en base, sinon numéro de TVA') ?></li>
+      <li>Nom et prénom de l’entrepreneur : <?= e(LEGAL_NOM) ?></li>
+      <li>Statut : <?= e(LEGAL_STATUT) ?></li>
+      <li>SIRET : <?= e(LEGAL_SIRET) ?></li>
+      <li>TVA : <?= e(LEGAL_TVA) ?></li>
       <li>Adresse : <?= e(ADRESSE_LIEU) ?>, <?= e(ADRESSE_RUE) ?>, <?= e(ADRESSE_VILLE) ?></li>
       <li>Téléphone : <a href="tel:<?= e(TELEPHONE_LIEN) ?>"><?= e(TELEPHONE) ?></a></li>
       <li>E-mail : <a href="mailto:<?= e(EMAIL) ?>"><?= e(EMAIL) ?></a></li>
     </ul>
-    <p>Directrice de la publication : <?= a_remplir('nom et prénom') ?>.</p>
+    <p>Directrice de la publication : <?= e(LEGAL_NOM) ?>.</p>
 
     <h2>Hébergement</h2>
     <p><?= e(HEBERGEUR) ?>.</p>
