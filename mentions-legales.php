@@ -26,7 +26,7 @@ require __DIR__ . '/includes/legal.php';
     <p><?= e(HEBERGEUR) ?>.</p>
 
     <h2>Conception du site</h2>
-    <p>Site conçu et réalisé par <?= a_remplir('nom du prestataire') ?>.</p>
+    <p>Site conçu et réalisé par Creaflix (creaflix.com).</p>
 
     <h2>Propriété intellectuelle</h2>
     <p>L’ensemble des contenus de ce site (textes, photographies, logos, illustrations, mise en page) est la propriété de <?= e(SITE_NOM) ?> ou de leurs auteurs respectifs. Toute reproduction, représentation ou diffusion, totale ou partielle, sans autorisation écrite préalable est interdite.</p>
